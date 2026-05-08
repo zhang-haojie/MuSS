@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use MuSS, please cite the arXiv paper."
+title: "MuSS: A Large-Scale Dataset and Cinematic Narrative Benchmark for Multi-Shot Subject-to-Video Generation"
+authors:
+  - family-names: Zhang
+    given-names: Haojie
+  - family-names: Wu
+    given-names: Di
+  - family-names: Liu
+    given-names: Bingyan
+  - family-names: Zhong
+    given-names: Linjie
+  - family-names: Wei
+    given-names: Yuancheng
+  - family-names: Ye
+    given-names: Xingsong
+  - family-names: Liu
+    given-names: Nanqing
+  - family-names: Liang
+    given-names: Yaling
+year: 2026
+url: "https://arxiv.org/abs/2604.23789"
+preferred-citation:
+  type: article
+  title: "MuSS: A Large-Scale Dataset and Cinematic Narrative Benchmark for Multi-Shot Subject-to-Video Generation"
+  authors:
+    - family-names: Zhang
+      given-names: Haojie
+    - family-names: Wu
+      given-names: Di
+    - family-names: Liu
+      given-names: Bingyan
+    - family-names: Zhong
+      given-names: Linjie
+    - family-names: Wei
+      given-names: Yuancheng
+    - family-names: Ye
+      given-names: Xingsong
+    - family-names: Liu
+      given-names: Nanqing
+    - family-names: Liang
+      given-names: Yaling
+  journal: "arXiv preprint arXiv:2604.23789"
+  year: 2026

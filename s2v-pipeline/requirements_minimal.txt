@@ -1,0 +1,41 @@
+# torch==2.6.0
+# torchvision==0.21.0
+# torchaudio==2.6.0
+diffusers
+transformers
+qwen_vl_utils
+scikit-image
+scikit-learn
+numpy
+timm
+pycocotools
+addict
+albumentations
+decord
+easydict
+ftfy
+kornia
+lap
+loguru
+modelscope
+moviepy
+pycocotools
+supervision
+opencv-python
+insightface
+onnxruntime-gpu
+gradio
+vllm
+ninja
+omegaconf
+packaging
+pandas
+pytorch_lightning
+regex
+scenedetect
+simple_lama_inpainting
+tenacity
+
+webdataset
+yapf
+# optional acceleration packages can be installed from local package mirrors

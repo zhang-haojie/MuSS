@@ -1,0 +1,62 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and local credentials
+.env
+*.env
+*cookies*.txt
+*.key
+*.pem
+
+# Downloaded/raw data
+download/data/
+data/
+videos/
+raw_videos/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Model weights and large artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Generated outputs
+outputs/
+results/
+logs/
+wandb/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
