@@ -3,7 +3,8 @@
 </p>
 
 <h3 align="center">
-  A Large-Scale Dataset and Cinematic Narrative Benchmark for Multi-Shot Subject-to-Video Generation
+  A Large-Scale Dataset and Cinematic Narrative Benchmark for <br>
+  Multi-Shot Subject-to-Video Generation
 </h3>
 
 <p align="center">
@@ -12,10 +13,12 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2604.23789">Paper</a> |
+  <a href="https://zhang-haojie.github.io/project-pages/muss.html">Project Page</a> |
   <a href="#code">Code</a>
 </p>
 
 <p align="center">
+  <a href="https://zhang-haojie.github.io/project-pages/muss.html"><img src="https://img.shields.io/badge/Project-Page-green" alt="Project Page"></a>
   <a href="https://arxiv.org/abs/2604.23789"><img src="https://img.shields.io/badge/arXiv-2604.23789-b31b1b.svg" alt="arXiv"></a>
   <img src="https://img.shields.io/badge/Code-Initial%20Release-blue" alt="Code">
 </p>
